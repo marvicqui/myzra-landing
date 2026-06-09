@@ -1075,6 +1075,167 @@ h1, h2, h3, h4 {
 }
 
 /* ----------------------------------------------------
+   VALUE PROPOSITION & METHODOLOGY SECTIONS
+   ---------------------------------------------------- */
+.value-prop-section {
+    padding: 8rem 0;
+    position: relative;
+}
+
+.value-prop-glow {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(14, 165, 233, 0.04) 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.value-prop-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.value-card {
+    border-color: hsla(210, 40%, 100%, 0.06);
+}
+
+.value-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    background: hsla(199, 89%, 48%, 0.1);
+    color: var(--clr-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.value-icon i {
+    width: 24px;
+    height: 24px;
+}
+
+.value-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 1rem;
+}
+
+.value-card p {
+    color: var(--clr-text-muted);
+    font-size: 0.92rem;
+}
+
+/* Methodology Section */
+.methodology-section {
+    padding: 8rem 0;
+    background-color: hsla(222, 47%, 4%, 0.3);
+    border-top: 1px solid var(--glass-border);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.methodology-steps {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+.method-step {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    padding: 0 1rem;
+}
+
+.step-num {
+    font-family: var(--font-heading);
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1;
+    background: linear-gradient(135deg, var(--clr-primary), var(--clr-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1rem;
+}
+
+.method-step h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+    color: var(--clr-text-light);
+}
+
+.method-step p {
+    color: var(--clr-text-muted);
+    font-size: 0.9rem;
+}
+
+.method-step-line {
+    flex-grow: 1;
+    height: 1px;
+    background: linear-gradient(90deg, var(--clr-primary), transparent);
+    opacity: 0.3;
+    margin-top: 1.5rem;
+}
+
+/* Success Cases Section */
+.success-cases-section {
+    padding: 8rem 0;
+    position: relative;
+}
+
+.cases-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.case-card {
+    border-color: hsla(45, 93%, 47%, 0.15);
+}
+
+.case-badge {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 100px;
+    background: hsla(199, 89%, 48%, 0.1);
+    color: var(--clr-primary);
+    border: 1px solid hsla(199, 89%, 48%, 0.2);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+}
+
+.case-metric {
+    font-family: var(--font-heading);
+    font-size: 3.8rem;
+    font-weight: 800;
+    line-height: 1;
+    background: linear-gradient(135deg, var(--clr-primary), var(--clr-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 1rem;
+}
+
+.case-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+}
+
+.case-card p {
+    color: var(--clr-text-muted);
+    font-size: 0.9rem;
+}
+
+/* ----------------------------------------------------
    SCROLL REVEAL & INTERSECT OBSERVER
    ---------------------------------------------------- */
 .reveal-on-scroll {
@@ -1127,6 +1288,12 @@ h1, h2, h3, h4 {
     .contact-container {
         grid-template-columns: 1fr;
         gap: 4rem;
+    }
+
+    .value-prop-grid,
+    .cases-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
     }
 }
 
@@ -1201,5 +1368,20 @@ h1, h2, h3, h4 {
         flex-direction: column;
         gap: 1.5rem;
         text-align: center;
+    }
+
+    .methodology-steps {
+        flex-direction: column;
+        gap: 3rem;
+        align-items: center;
+    }
+
+    .method-step-line {
+        display: none;
+    }
+
+    .method-step {
+        width: 100%;
+        max-width: 320px;
     }
 }
